@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "generated_utc": "2026-12-25T13:37Z",
+  "verdict": "tests",
+  "tests": {
+    "tests/test_build_site.py": "unreviewed",
+    "tools/test_manifest_gate.py": "unreviewed"
+  }
+}
